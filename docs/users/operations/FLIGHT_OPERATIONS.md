@@ -137,6 +137,8 @@ Update fields such as:
 - `Squawks`
 - `PIREPs`
 
+`Tach Hours` is the cumulative tach meter reading (engine RPM-based time). `Hobbs Hours` is the separate elapsed-time meter reading. Use the matching field for each meter; the readings are not interchangeable. Flight-operations management and end-early forms label the tach field `Tach Hours` even when Hobbs tracking is disabled.
+
 Corrected data affects resource hour tracking, maintenance visibility, and invoice generation. Verify changes before the billing period closes.
 
 ### 6.2 Adding a missing entry
@@ -255,3 +257,7 @@ Action:
 ---
 
 [Contact Ground Website](https://www.contactground.com)
+
+### Weather in preflight emails
+
+Preflight email weather is a snapshot. The METAR observation time and weather snapshot generation time include the date, local time, and Zulu time. METAR freshness describes its age when the email was generated; it does not update when you open the email. Select **View current weather** to open the preflight dispatch and load the latest available weather.

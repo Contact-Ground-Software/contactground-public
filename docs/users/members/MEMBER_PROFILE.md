@@ -21,6 +21,10 @@ Open `Profile` from the sidebar. Main sections:
 ### 2.2 Email
 1. Email is shown as your account identifier.
 2. Use `Verify Email` / `Resend Email` to send verification.
+3. To update your address on the web, click `Change email`, enter your new address, and click `Send verification link`.
+4. Open the verification link sent to your new address. Your existing address remains in use until verification is complete. The link returns you to your profile with the updated address.
+
+Changing your email is separate from saving other profile settings. If sending fails, the dialog shows an error and lets you retry.
 
 ### 2.3 Phone
 1. Enter your number.
@@ -75,6 +79,8 @@ Depending on organization setup, you may:
 1. Update expiration dates for organization-level reminder types.
 2. Create personal reminder types.
 3. Delete personal reminder types.
+
+Expiration dates and personal reminder days save automatically when you leave the field (for example, by pressing Tab). You can finish typing before the value is saved.
 
 If your org enforces a reminder type, expired status can block booking until updated.
 

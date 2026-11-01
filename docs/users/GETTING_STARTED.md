@@ -12,6 +12,10 @@ Creating an organization starts the seven-day trial automatically. The trial cur
 
 The organization form starts with the club name, ICAO home base, flight-operations mode, and invitation setting. Expand the advanced sections to configure scheduling, optional features, Hobbs/Tach tracking, invoicing, and messaging.
 
+## Joining from an Invitation
+
+Open your invitation link, complete the security check if shown, then choose Google, Apple, or Microsoft to sign in. Use the account that received the invitation. After signing in, confirm that you want to join the organization.
+
 ## Getting-Started Checklist
 
 Organization owners and administrators can open **Getting started** from the trial banner or dashboard. The checklist covers:

@@ -25,7 +25,16 @@ Depending on your role and your organization's enabled features, you may have ac
 - Identify inactive or pending members.
 - Use as a starting point for auditing member records.
 
-### 3.2 Resources Report
+### 3.2 Member Last Flight Report
+
+**What it shows:** Every current organization member, the date of their most recent recorded flight, and the time elapsed since that flight. Members without a positive-hours post-flight entry are shown as `Never`.
+
+**How to use it:**
+- Identify members who have not flown recently.
+- Find members with no recorded flights.
+- Sort by elapsed time to prioritize outreach or proficiency follow-up.
+
+### 3.3 Resources Report
 
 **What it shows:** All resources (aircraft, equipment) in your organization including name, type, status, and configuration.
 
@@ -33,7 +42,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Confirm resource inventory is accurate.
 - Identify resources that may be unavailable or under maintenance.
 
-### 3.3 Bookings Report
+### 3.4 Bookings Report
 
 **What it shows:** Booking history including resource, member, and time details for each reservation.
 
@@ -48,7 +57,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Start and end time
 - Event type
 
-### 3.4 Resource Usage by Member Report
+### 3.5 Resource Usage by Member Report
 
 **What it shows:** A breakdown of how much each resource has been used, grouped by member.
 
@@ -57,7 +66,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Inform billing audits and planning decisions.
 - Identify underused or overused resources.
 
-### 3.5 Flight Operations Report
+### 3.6 Flight Operations Report
 
 **What it shows:** Flight operation entries including Hobbs/tach values, member, resource, and flight details.
 
@@ -72,7 +81,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Oil usage (if recorded)
 - Flight date
 
-### 3.6 Maintenance Report
+### 3.7 Maintenance Report
 
 **What it shows:** Open and recently resolved maintenance items across all resources.
 
@@ -87,7 +96,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Due date or due hours
 - Status (open/resolved)
 
-### 3.7 Squawks Report
+### 3.8 Squawks Report
 
 **What it shows:** All squawks (pilot-reported issues) for your organization's resources, filterable by resource and status.
 
@@ -102,7 +111,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Reported by and date
 - Status (open/closed)
 
-### 3.8 Endorsements Report
+### 3.9 Endorsements Report
 
 **What it shows:** All endorsements assigned to members, including who assigned each endorsement and when.
 
@@ -117,7 +126,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Assigned by
 - Date assigned
 
-### 3.9 Oil Usage Report
+### 3.10 Oil Usage Report
 
 **What it shows:** Oil added during post-flight entries, by resource and date.
 
@@ -126,7 +135,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Identify resources consuming unusual amounts of oil.
 - Support maintenance planning by correlating oil usage with flight hours.
 
-### 3.10 Invoices Report
+### 3.11 Invoices Report
 
 **What it shows:** Generated invoices including member, amount, status, and billing period.
 
@@ -141,7 +150,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Billing period
 - Line item summary
 
-### 3.11 Uninvoiced Billing Lines Report
+### 3.12 Uninvoiced Billing Lines Report
 
 **What it shows:** Billing line items that have been generated but not yet included in an invoice.
 
@@ -150,7 +159,7 @@ Depending on your role and your organization's enabled features, you may have ac
 - Confirm all flight and resource usage has been captured before generating invoices.
 - Use before running invoice generation to review what will be billed.
 
-### 3.12 Resource Expenses Report
+### 3.13 Resource Expenses Report
 
 **What it shows:** Entered fixed and variable resource expenses by date range and resource. This report is available when Expense Management is enabled for the organization.
 

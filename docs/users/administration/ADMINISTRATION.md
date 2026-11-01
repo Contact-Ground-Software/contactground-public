@@ -189,7 +189,7 @@ Turns on invoice and credit workflows.
 - `Manual Invoicing`: manage invoices directly in Contact Ground
 - `QuickBooks Integration`: sync accounting workflows with QuickBooks Online
 3. `Invoice Hour Type` (when Hobbs is enabled):
-- `Tach Time` or `Hobbs Time` for flight-hour billing basis
+- `Tach Time` (engine RPM-based hours) or `Hobbs Time` (elapsed time while the meter is active) for flight-hour billing basis
 4. `Notify members about invoices`:
 Sends member invoice emails when enabled.
 5. `Monthly Member Rate`:
