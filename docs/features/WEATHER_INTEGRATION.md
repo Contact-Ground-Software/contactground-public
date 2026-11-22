@@ -1,6 +1,6 @@
 # Weather Integration
 
-This manual explains weather information available in Contact Ground. Weather data is retrieved from [aviationweather.gov](aviationweather.gov) and may not always be available for airports outside of the US.
+This manual explains weather information available in Contact Ground. Weather data is retrieved from [aviationweather.gov](https://aviationweather.gov) and may not always be available for airports outside of the US.
 
 ## 1. What Weather Integration Provides
 

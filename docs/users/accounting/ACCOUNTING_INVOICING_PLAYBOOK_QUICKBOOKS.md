@@ -136,7 +136,7 @@ If a synced credit memo needs changes:
 1. Delete the credit memo in QuickBooks Online.
     * Find the credit memo and go to Edit
     * On the bottom edge click More and then Delete.
-2. Wait for webhook processing to unlock it in Contact Ground. Typically this occurs nearly immediately.
+2. Wait for the QuickBooks update to unlock it in Contact Ground. Typically this occurs nearly immediately.
 3. In `Invoices` -> `Manage Credits`, edit or delete the credit in Contact Ground.
 4. After edit and approved/active, Contact Ground syncs updated values as a new QuickBooks Online credit memo.
 
@@ -192,7 +192,7 @@ Action:
 
 ### 6.3 Post-send checklist
 1. Record payments in QuickBooks Online.
-2. Confirm webhook-driven paid status updates in Contact Ground.
+2. Confirm that payment status updates from QuickBooks appear in Contact Ground.
 
 ---
 

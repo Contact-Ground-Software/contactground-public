@@ -1,6 +1,6 @@
 # Contact Ground Feature Documentation
 
-Welcome to the Contact Ground feature documentation. This index helps you navigate the product capability guides in the `docs/features` folder and find the technical overview for each major workflow area.
+Welcome to the Contact Ground feature documentation. This index helps you navigate public guides to product capabilities and customer workflows.
 
 ---
 
@@ -19,12 +19,15 @@ If you are looking for step-by-step instructions by role, start with the [User D
 - **[Resource Expense Tracking](/docs/features/RESOURCE_EXPENSE_TRACKING.md)** - Entered resource expenses, maintenance cost estimates, and resource-specific cost forecasting
 
 ### Communication & Visibility
+- **[Mobile Notifications, Drafts, and Support](/docs/features/MOBILE_RELIABILITY.md)** - Notification health, saved flight reports, and help in the mobile app
 - **[Blog Entries](/docs/features/BLOG_ENTRIES.md)** - Club news and informational posting features
 - **[Documents](/docs/features/DOCUMENTS.md)** - Club reference files, required reading, member uploads, and approval tracking
+- **[Invitation Email Delivery](/docs/features/INVITATION_DELIVERY.md)** - Invitation status, delivery delays, and resend guidance
 - **[Notifications](/docs/features/NOTIFICATIONS.md)** - Email, SMS, push, and in-app notification behavior
 - **[Organizational Messaging](/docs/features/ORGANIZATIONAL_MESSAGING.md)** - Internal club messaging and communication workflows
 
 ### Flight Operations & Dispatch
+- **[Calendar Booking](/docs/features/CALENDAR_BOOKING.md)** - Booking alongside existing events and local clock behavior
 - **[Flight Operations](/docs/features/FLIGHT_OPERATIONS.md)** - Dispatch board, operational workflows, and tracking for active flying operations
 
 ### Maintenance & Reliability
@@ -36,15 +39,6 @@ If you are looking for step-by-step instructions by role, start with the [User D
 - **[Currency Reminders](/docs/features/CURRENCY_REMINDERS.md)** - Reminder workflows for expiring pilot currency items
 - **[Endorsements](/docs/features/ENDORSEMENTS.md)** - Endorsement tracking and access control for aircraft/resource usage
 - **[IFR Endorsement](/docs/features/IFR_ENDORSEMENT.md)** - IFR-specific qualification and access guidance
-
-### Communication & Visibility
-- **[Blog Entries](/docs/features/BLOG_ENTRIES.md)** - Club news and informational posting features
-- **[Notifications](/docs/features/NOTIFICATIONS.md)** - Email, SMS, push, and in-app notification behavior
-- **[Organizational Messaging](/docs/features/ORGANIZATIONAL_MESSAGING.md)** - Internal club messaging and communication workflows
-
-### Accounting & Reporting
-- **[QuickBooks Integration](/docs/features/QUICKBOOKS_INTEGRATION.md)** - QuickBooks Online connection, mapping, and invoicing support
-- **[Reports](/docs/features/REPORTS.md)** - Reporting capabilities for operations, billing, and activity review
 
 ### Weather & Decision Support
 - **[Weather Integration](/docs/features/WEATHER_INTEGRATION.md)** - Aviation weather data surfaced inside operational workflows

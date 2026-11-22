@@ -12,7 +12,9 @@ When Expense Management is enabled, maintenance reminders can also store estimat
 
 ## 2. Reminder Days Field
 
-Each maintenance item has a **Reminder (days before due)** field.  When set to a value greater than zero, the notification service sends a `maintenance` notification to all operations-capable roles (`owner`, `admin`, `operations`) on:
+Each maintenance item has a **Reminder (days before due)** field. When set to a
+value greater than zero, Contact Ground notifies owners, organization admins, and
+operations staff on:
 
 | Item type | Reminder sent on |
 |-----------|-----------------|
@@ -42,7 +44,7 @@ When an item is tracked by hours (i.e., both `Hours Interval` and `Due at Hours`
 
 5. If there is no usage history, or the item is already overdue, no prediction is shown.
 
-The predicted rate is recalculated each time data is loaded; it is not stored in the database.
+Predictions are updated as usage data changes.
 
 ## 4. Calendar Display
 
@@ -80,7 +82,8 @@ To change due dates or intervals, navigate to `Resource` → select the resource
    - `Reminder (days before due)` — enter the number of days in advance to notify the operations team
 5. Save.
 
-The notification service checks for reminders on every cycle (approximately every 5 minutes) and sends notifications when the trigger date matches today.
+Reminders are checked automatically and are sent when the reminder date is
+reached. Allow a few minutes for a newly due reminder to arrive.
 
 ## 7. Viewing Predictions in the Resource Detail
 

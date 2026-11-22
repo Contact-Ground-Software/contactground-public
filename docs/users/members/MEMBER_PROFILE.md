@@ -4,6 +4,9 @@ This guide documents the profile features that are implemented in Contact Ground
 
 ## 1. Profile Sections
 
+In the mobile app, **Settings** also includes notification health checks and
+support controls. See [Mobile Notifications, Drafts, and Support](/docs/features/MOBILE_RELIABILITY.md).
+
 Open `Profile` from the sidebar. Main sections:
 1. `Profile` (name, email, phone)
 2. `Notification Methods`

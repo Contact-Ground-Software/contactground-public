@@ -195,7 +195,7 @@ Welcome to the Contact Ground user documentation. This guide helps you find the 
 
 ## 📋 Feature Documentation
 
-For technical feature overviews and implementation details, see the [features](/docs/features/) directory:
+For public feature overviews and customer workflows, see the [features](/docs/features/) directory:
 - [Blog Entries](/docs/features/BLOG_ENTRIES.md)
 - [Currency Reminders](/docs/features/CURRENCY_REMINDERS.md)
 - [Documents](/docs/features/DOCUMENTS.md)

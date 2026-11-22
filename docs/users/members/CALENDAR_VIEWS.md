@@ -6,6 +6,10 @@ This manual explains the different calendar views in Contact Ground, how to filt
 
 Open `Calendar` from the left sidebar. The calendar is your primary tool for viewing and creating reservations.
 
+### In the mobile app
+
+Open **Schedule** to choose **Day**, **Week**, **Month**, **Resource**, or **List**. View buttons may wrap onto two rows on narrow screens. Scroll vertically to reach the final month rows and the selected day’s events; timeline views can also scroll horizontally. The layout adjusts when you open, close, or rotate a foldable device.
+
 ## 2. Calendar Views
 
 Contact Ground provides three calendar views. Switch between them using the view selector in the calendar header.
@@ -57,6 +61,16 @@ Shows all resources (aircraft/equipment) side by side for the current day.
 - Scroll left and right if more resources exist than fit on screen
 - Use the date navigation arrows to move between days
 
+### 2.4 Month View in the Mobile App
+
+The mobile app's Month view shows six Sunday-to-Saturday weeks. The weekday
+header stays separate from the dates on phones and tablets. Dimmed dates from
+adjacent months also show their events, including dates in the final row.
+
+Tap a date to see its agenda. Press and hold a date, or tap `+ Event`, to create
+an event on that day. Use `Prev` and `Next` to move between months, or tap the
+month title to return to the current month.
+
 ## 3. Switching Between Views
 
 On desktop, use the view selector dropdown in the upper right of the calendar header:
@@ -100,6 +114,8 @@ Availability blocks show when instructors are available for training requests. C
 
 Click any open time slot on the calendar to open the event creation dialog. See:
 `docs/users/members/PILOT_SCHEDULING_GUIDE.md`
+
+On the web, organization owners and admins can create a historical event by selecting **Allow a past start time** on the new-event form and then entering the start and end dates. Select the checkbox separately for each historical event. Owners and admins can also move an existing event into the past. Regular members must use a start time at or after the current time when saving from the event form.
 
 ## 8. Event Types on the Calendar
 

@@ -41,7 +41,7 @@ Currency reminders use member notification preferences:
 1. Category toggle: `Currency Reminders`.
 2. Delivery method: email/SMS/push from profile settings.
 
-## 5. Data Model Behavior (User-Visible)
+## 5. Managing Reminder Types
 
 1. Organization-level reminder types are shared across all members.
 2. Members cannot delete organization-level reminder types.

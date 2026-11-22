@@ -24,6 +24,8 @@ To change or cancel:
 2. Edit fields or delete the event.
 3. Save/confirm.
 
+Deleting another member's event requires the appropriate role and your organization's reserve-on-behalf setting. Web users must provide a comment. Mobile currently allows deletion without a comment while a comment field is being added.
+
 ## 3. Availability Requests (If Enabled)
 
 If your organization enables availability events:

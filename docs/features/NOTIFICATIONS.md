@@ -18,10 +18,10 @@ This manual explains how Contact Ground notifications are generated, delivered, 
 ### 1.3 Replying to an organization message
 1. Organization message notifications (✉️) include a **Reply** button.
 2. Click **Reply** to open the compose page where you can type and send a reply.
-3. Your reply is recorded immediately. The original sender and original recipients are notified through the organization messaging dispatch queue; you are not notified of your own reply.
+3. Your reply is recorded immediately. The original sender and original recipients are notified; you are not notified of your own reply.
+4. This lets members who opt out of email still participate in message threads.
 
 SMS organization-message replies are not monitored. Use the app, web thread, or email reply when you need your response added to the thread.
-4. This lets members who opt out of email still participate in message threads.
 
 ## 2. How Notifications are Delivered
 
@@ -33,6 +33,11 @@ SMS organization-message replies are not monitored. Use the app, web thread, or 
 1. Sent only when `Email Notifications` is enabled on your profile.
 2. Uses your account email address.
 3. In-app notifications are still created even if email delivery fails.
+
+Email messages support light and dark appearance in compatible mail apps, and
+layouts adapt to narrow screens. Your mail app controls the final appearance;
+some clients automatically adjust colors or display the light version even when
+dark mode is enabled.
 
 ### 2.3 SMS
 SMS is sent only when all conditions are true:
@@ -48,8 +53,8 @@ Full disclosure: [`/policies/sms-consent.html`](/policies/sms-consent.html)
 ### 2.4 Push
 1. The profile has a `Push Notifications` toggle. Push is sent when:
    - Push is enabled on profile.
-   - The mobile app has registered an active device token.
-   - APNs/FCM server credentials are configured correctly.
+   - Notifications are permitted for Contact Ground in the device's settings.
+   - The mobile app is signed in and has registered for notifications.
 2. In-app notifications are still created even if push delivery fails.
 
 ## 3. Notification Categories
@@ -116,6 +121,8 @@ Note:
 If you change or assign a checklist, you yourself do not receive the notification.
 
 ### 5.2 SMS is not being delivered
+If your number was cleared during a security-related phone-number reset, enter it again in your profile and complete verification before enabling SMS notifications. Verified numbers are not part of that reset.
+
 1. Verify phone number status in profile.
 2. Confirm SMS consent was accepted when enabling SMS notifications.
 3. Confirm `SMS Notifications` is enabled.
@@ -131,7 +138,9 @@ SMS notifications can only be configured through the web site.
 
 ### 5.4 Push notifications are not arriving
 1. Confirm `Push Notifications` is enabled in profile.
-2. Confirm the mobile app has registered a push token (sign in again if needed).
+2. Allow notifications for Contact Ground in your device's settings.
+3. Sign in to the mobile app again if needed.
+4. If notifications still do not arrive, contact support.
 
 ---
 

@@ -96,6 +96,10 @@ Email replies still work: replying to the message email adds the response to the
 
 SMS delivery is outbound-only for organization messaging. Members with verified SMS notifications can receive organization messages and replies by SMS, but SMS replies are not monitored. To reply, use the app, web thread, or email reply.
 
+### Replying in the mobile app
+
+Open **Messages → Org Messaging**, then choose **Reply** on a conversation or a specific reply. The reply screen identifies the sender and shows the message you are answering. While the keyboard is open, the reply field and **Send reply** button stay visible; scroll the message context above them as needed.
+
 ## 8. Best Practices
 
 1. **Write specific subjects.** Members use the subject to decide urgency and relevance. Vague subjects lead to missed messages.

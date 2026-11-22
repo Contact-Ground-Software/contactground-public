@@ -28,7 +28,7 @@ Complete guides organized by role:
 ### Feature Documentation
 **[Feature Documentation →](/docs/features/)**
 
-Technical feature overviews and capabilities:
+Public feature overviews and capabilities:
 - Blog Entries
 - Currency Reminders
 - Documents
@@ -80,7 +80,7 @@ Technical feature overviews and capabilities:
 See the "Common Tasks" section in [User Documentation](/docs/users/INDEX.md#-common-tasks)
 
 ### By Feature
-Browse [Feature Documentation](/docs/features/) for technical details
+Browse [Feature Documentation](/docs/features/) for capabilities and customer workflows.
 
 ---
 
@@ -96,11 +96,11 @@ Practical, task-oriented documentation for end users:
 **Location**: `docs/users/`
 
 ### Feature Documentation
-Technical feature overviews:
+Public feature overviews:
 - Feature capabilities
 - How features work together
 - Configuration options
-- Implementation details
+- How to use each feature
 
 **Location**: `docs/features/`
 

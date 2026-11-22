@@ -27,7 +27,7 @@ Complete these steps before mapping:
 4. After authorization, you are returned to Contact Ground.
 5. The QuickBooks card displays the connection status.
 
-**Important:** The connection uses OAuth tokens. If the connection becomes stale or you revoke access in QuickBooks, you must reconnect.
+**Important:** If the connection expires or you revoke access in QuickBooks, you must reconnect.
 
 ## 3. Member to Customer Mapping
 
