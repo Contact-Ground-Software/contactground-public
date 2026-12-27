@@ -1,5 +1,7 @@
 # Getting Started
 
+On the web sign-in page, choose Google, Apple, or Microsoft to get started. If email-and-password sign-in is available, select **Create an account**, enter your details, and use the verification link sent to your email.
+
 ## Starting a New Organization on the Web
 
 After signing in without an organization, choose one of these paths:
@@ -14,7 +16,7 @@ The organization form starts with the club name, ICAO home base, flight-operatio
 
 ## Joining from an Invitation
 
-Open your invitation link, complete the security check if shown, then choose Google, Apple, or Microsoft to sign in. Use the account that received the invitation. After signing in, confirm that you want to join the organization.
+Open your invitation link and complete the security check if shown. If email-and-password sign-in is available, enter your name and create a password for the invited email address. Open the verification email to return to your invitation. If you already have an account, select **Already have an account? Sign in**, or continue with Google, Apple, or Microsoft using the account that received the invitation. Confirm that you want to join the organization.
 
 ## Getting-Started Checklist
 
@@ -94,3 +96,7 @@ Dispatch reminder note:
 ---
 
 [Contact Ground Website](https://www.contactground.com)
+
+### Sign in with a passkey
+
+After creating and verifying your account using an existing sign-in method, open **Profile → Manage passkeys** on the website to add a passkey. You can then choose **Sign in with a passkey** on web or mobile. Mobile enrollment and removal are available through **Settings → Manage passkeys on website**. See [Member Profile and Personal Settings](members/MEMBER_PROFILE.md#passkeys) for setup and recovery guidance.

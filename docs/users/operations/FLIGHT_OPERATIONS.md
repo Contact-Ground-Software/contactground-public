@@ -114,6 +114,8 @@ Member reminder timing:
    - an included event being changed
    - an event being created on someone else's behalf
 
+Automatic overdue reminders for missing hours start 30 minutes after a flight ends and are only sent within 24 hours of its scheduled end. Older missing reports can still be entered from Flight Ops.
+
 ## 6. Correcting Flight Ops Data
 
 From `Flight Ops`:

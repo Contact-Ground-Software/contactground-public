@@ -96,6 +96,10 @@ You can:
 2. Add it to Apple/Google/Outlook.
 3. Regenerate the token (invalidates old links).
 
+## Change or Reset Your Password
+
+If your account uses a password, open **Profile → Change password** and enter your current and new passwords. If you forgot your password, select **Forgot password?** on the web sign-in page and request a reset link. Open the email link to choose a new password. If the link expires, request a fresh one.
+
 ## 7. Delete Account and User Data
 
 You can self-serve account deletion directly in the app.
@@ -171,3 +175,13 @@ Action:
 ---
 
 [Contact Ground Website](https://www.contactground.com)
+
+## Passkeys
+
+On the website, open **Profile → Manage passkeys**. Verify your email, then choose **Add passkey** and follow your device’s fingerprint, face, PIN, or security-key prompt. You can give each passkey a name to recognize it later. If asked to sign in again, do so before retrying enrollment.
+
+Choose **Sign in with a passkey** on the web or mobile sign-in screen. The mobile app opens a secure system-browser window and returns you to the app after authentication. Mobile **Settings → Manage passkeys on website** opens your web profile for enrollment and removal; you may need to sign in separately on the website.
+
+Passkeys need a supported browser and a secure connection. A passkey saved only on one device may require that device when signing in elsewhere; your password manager may sync it across devices. Development and production sites use separate passkeys.
+
+To remove a lost or unused passkey, open **Manage passkeys**, choose **Remove**, and confirm. This removes its access to Contact Ground; you may also want to delete the saved entry from your password manager. Keep access to a password or linked social account for recovery. If you lose a passkey, use another existing sign-in method, then remove the lost passkey and add a replacement.
